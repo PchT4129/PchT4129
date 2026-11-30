@@ -40,7 +40,7 @@ Detection in cluttered port footage under real deployment constraints.
 ---
 
 ## Elsewhere
-[yixiao-tao.com](https://yixiao-tao.com) · i@yixiao-tao.com · [LinkedIn](https://www.linkedin.com/in/yixiao-tao-44935b260/)
+i@yixiao-tao.com · [LinkedIn](https://www.linkedin.com/in/yixiao-tao-44935b260/)
 
 
 ---

@@ -10,9 +10,9 @@ I work on spatial intelligence, and the part of robotics where large models meet
 
 ## Selected work
 
-### LiDAR-based 3D Data Capture on Mobile (in progress)
+### 3D Data Capture on Mobile (in progress)
 
-The bottleneck in 3DGS reconstruction quality often lies not in the backend algorithms, but in the quality of the captured data — while professional capture hardware remains costly. To address this, I am developing a low-cost, LiDAR-based data capture front end for the iPhone Pro series.
+The bottleneck in 3DGS reconstruction quality often lies not in the backend algorithms, but in the quality of the captured data — while professional capture hardware remains costly. To address this, I am developing a series of low-cost data capture front ends on mobile.
 
 
 ### SAV-SLAM — Evidence-Graded Audio-Visual Sound Attribution
@@ -60,9 +60,9 @@ i@yixiao-tao.com · [LinkedIn](https://www.linkedin.com/in/yixiao-tao-44935b260/
 
 ### 代表项目
 
-**基于 LiDAR 的移动端三维数采（在研）**
+** 移动端三维数采（在研）**
 
-3DGS 重建质量的瓶颈往往不在后端算法，而在前端数据质量；而传统专业采集设备的成本又难以控制。为此，正在 iPhone Pro 系列上开发基于 LiDAR 的低成本数据采集端。
+3DGS 重建质量的瓶颈往往不在后端算法，而在前端数据质量；而传统专业采集设备的成本又难以控制。为此，正在移动端系列上开发低成本数据采集端。
 
 **SAV-SLAM — 基于证据分级的视听声源归属系统**
 
